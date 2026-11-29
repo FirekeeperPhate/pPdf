@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -28,9 +28,9 @@
 
   <ItemGroup>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
-    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
     <PackageReference Include="PDFiumCore" Version="4688.0.0" />
-    <PackageReference Include="PDFsharp-wpf" Version="6.2.4" />
+    <PackageReference Include="PDFsharp-wpf" Version="6.5.0" />
   </ItemGroup>
 
   <ItemGroup>
